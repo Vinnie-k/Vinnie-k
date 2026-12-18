@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Vincent 👋</h1>
+<h1 align="center">Hi, I'm Vincent </h1>
 
 ![snake](https://raw.githubusercontent.com/Vinnie-k/Vinnie-k/output/github-snake-dark.svg)
 
