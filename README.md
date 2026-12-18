@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=30&duration=3000&color=FF7A00&center=true&vCenter=true&width=700&height=60&repeat=false&lines=I%27m+Vincent" alt="I'm VincentKipruto" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=30&duration=3000&color=FF7A00&center=true&vCenter=true&width=700&height=60&repeat=false&lines=I%27m+Vincent+Kipruto" alt="I'm Vincent" />
 </p>
 
 <p align="center">
