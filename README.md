@@ -15,7 +15,11 @@
   Junior full-stack developer based in Nairobi, recently graduated in software engineering.<br/>
   I build web apps, APIs and data tools, take on freelance client work, and keep learning every day.
 </p>
-
+<h3 align="center">Let's connect</h3>
+<p align="center">
+  <a href="https://linkedin.com/in/vincentkipruto"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:vincentkipruto82@gmail.com"><img src="https://img.shields.io/badge/Email-FF7A00?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 <h3 align="center">Tech stack</h3>
 
 <p align="center"><b>Languages</b></p>
