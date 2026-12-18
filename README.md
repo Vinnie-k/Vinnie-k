@@ -7,4 +7,4 @@
 ## 🚀 Projects
 - **FarmSight**: agri-analytics platform for Kenyan farmers
 - **MotherGoose Collection**: Next.js e-commerce platform
-- **Matatu Fare & Route API**: my first Go project
+
